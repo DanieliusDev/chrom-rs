@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Publish to Crates.io
         run: cargo publish
